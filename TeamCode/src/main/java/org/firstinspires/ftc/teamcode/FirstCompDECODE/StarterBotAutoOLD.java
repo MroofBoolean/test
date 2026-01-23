@@ -83,7 +83,7 @@ public class StarterBotAutoOLD extends OpMode
      * can be much shorter, but the longer break is reasonable since it maximizes the likelihood
      * that each shot will score.
      */
-    final double TIME_BETWEEN_SHOTS = 4; // was 2
+    final double TIME_BETWEEN_SHOTS = 3; // was 2
 
     /*
      * Here we capture a few variables used in driving the robot. DRIVE_SPEED and ROTATE_SPEED
@@ -99,7 +99,7 @@ public class StarterBotAutoOLD extends OpMode
     final double WHEEL_DIAMETER_MM = 96;
     final double ENCODER_TICKS_PER_REV = 537.7;
     final double TICKS_PER_MM = (ENCODER_TICKS_PER_REV / (WHEEL_DIAMETER_MM * Math.PI));
-    final double TRACK_WIDTH_MM = 404;
+    final double TRACK_WIDTH_MM = 192.085; //was 404
 
     int shotsToFire = 3; //The number of shots to fire in this auto.
 
